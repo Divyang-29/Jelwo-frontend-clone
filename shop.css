@@ -1,0 +1,167 @@
+/* ================= HERO ================= */
+.hero {
+  height: 35vh;
+  background: url("img/hero-bg.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: url("https://jelwo.myshopify.com/cdn/shop/files/jewelry-3-breadcrumb.jpg?v=1742473987&width=1920");
+}
+
+.hero-content {
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.hero-content p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 600;
+}
+
+/* ================= PRODUCT GRID ================= */
+.products {
+  padding: 60px 0;
+}
+
+.products-container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.product-card {
+  background: #f9f9f9;
+  padding: 30px 20px;
+  border-radius: 8px;
+  text-align: center;
+  position: relative;
+}
+
+.product-card img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  background: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive grid */
+@media (max-width: 992px) {
+  .products-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .hero .overlay {
+    background: url("https://jelwo.myshopify.com/cdn/shop/files/jewelry-3-breadcrumb.jpg?v=1742473987&width=1920");
+  }
+}
+
+@media (max-width: 768px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero .overlay {
+    background: url("https://jelwo.myshopify.com/cdn/shop/files/jewelry-3-breadcrumb.jpg?v=1742473987&width=1920");
+  }
+}
+
+@media (max-width: 480px) {
+  .products-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+   .hero .overlay {
+    background: url("https://jelwo.myshopify.com/cdn/shop/files/jewelry-3-breadcrumb.jpg?v=1742473987&width=1920");
+  }
+}
+
+/* ================= FOOTER ================= */
+.jelwo-footer {
+  background: #fafafa;
+}
+
+.footer-heading {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #444;
+  text-decoration: none;
+}
+
+.footer-text {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.footer-social i {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.subscribe-wrapper input {
+  height: 48px;
+}
+
+.subscribe-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin-left: 10px;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #888;
+}
+
+.logo-img {
+  height: 35px;
+  object-fit: contain;
+  padding: 5px;
+}
+.logo-mobile {
+  height: 32px;
+  object-fit: contain;
+}
+
+.user-link {
+  text-decoration: none;
+  color: inherit; /* keeps icon color same as parent */
+}

@@ -1,0 +1,185 @@
+.cart-section {
+  font-family: "Inter", sans-serif;
+}
+
+.free-shipping p {
+  letter-spacing: 0.5px;
+}
+
+.progress {
+  width: 300px;
+  height: 4px;
+  background: #eee;
+}
+
+.progress-bar {
+  width: 20%;
+  background: #b08b6d;
+}
+
+/* TABLE */
+.cart-table th {
+  border-bottom: 1px solid #eee;
+  font-weight: 600;
+}
+
+.cart-img {
+  width: 70px;
+  border-radius: 4px;
+}
+
+.price del {
+  color: #999;
+  margin-left: 5px;
+}
+
+/* QUANTITY */
+.qty-box {
+  display: inline-flex;
+  border: 1px solid #ddd;
+  align-items: center;
+}
+
+.qty-box button {
+  border: none;
+  background: none;
+  padding: 6px 10px;
+}
+
+.qty-box span {
+  padding: 0 10px;
+}
+
+/* DISCOUNT */
+.discount-box {
+  display: flex;
+  border: 1px solid #ddd;
+}
+
+.discount-box input {
+  border: none;
+  flex: 1;
+  padding: 10px;
+}
+
+.discount-box button {
+  background: #b08b6d;
+  color: #fff;
+  border: none;
+  padding: 0 18px;
+}
+
+/* BUTTONS */
+.return-btn {
+  background: #b08b6d;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 30px;
+}
+
+.return-btn:hover {
+  background: #9a7358;
+  color: #fff;
+}
+
+/* SUMMARY */
+.summary-box {
+  background: #f7efe9;
+  padding: 25px;
+  border-radius: 6px;
+}
+
+.checkout-btn {
+  background: #b08b6d;
+  color: #fff;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.checkout-btn:hover {
+  background: #9a7358;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+
+  /* FREE SHIPPING */
+  .progress {
+    width: 100%;
+  }
+
+  /* TABLE → STACKED */
+  .cart-table thead {
+    display: none;
+  }
+
+  .cart-table tr {
+    display: block;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+  }
+
+  .cart-table td {
+    display: block;
+    text-align: left !important;
+    padding: 10px 0;
+  }
+
+  /* PRODUCT ROW */
+  .cart-img {
+    width: 60px;
+  }
+
+  /* QUANTITY CENTER */
+  .qty-box {
+    margin-top: 10px;
+  }
+
+  /* TOTAL ALIGN */
+  .cart-table td:last-child {
+    font-weight: 600;
+  }
+
+  /* DISCOUNT & RETURN BUTTON */
+  .discount-box {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .return-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* SUMMARY BOX FULL WIDTH */
+  .summary-box {
+    margin-top: 30px;
+  }
+
+  /* CHECKOUT BUTTON BIG */
+  .checkout-btn {
+    padding: 14px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .cart-section {
+    padding: 30px 0;
+  }
+
+  .cart-img {
+    width: 50px;
+  }
+
+  .qty-box button {
+    padding: 6px 8px;
+  }
+
+  .summary-box {
+    padding: 20px;
+  }
+}

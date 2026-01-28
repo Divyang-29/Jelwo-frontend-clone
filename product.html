@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="product.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- ================= MOBILE NAV ================= -->
+    <div
+      class="mobile-nav d-lg-none d-flex justify-content-between align-items-center px-2 py-2 border-bottom bg-white"
+    >
+      <button
+        class="btn p-0 m-0"
+        data-bs-toggle="collapse"
+        data-bs-target="#mobileMenu"
+      >
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
+
+      <img
+        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+        class="logo-mobile"
+        alt="Jelwo Logo"
+      />
+
+      <div class="d-flex align-items-center gap-1">
+        <i class="fa-solid fa-bag-shopping fs-4"></i>
+        <span class="cart-count">(0)</span>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU COLLAPSE -->
+    <div class="collapse bg-white border-bottom" id="mobileMenu">
+      <ul class="list-unstyled p-3 fs-5">
+        <li class="py-2 border-bottom"><a href="index.html">Home</a></li>
+        <li class="py-2 border-bottom"><a href="shop.html">Shop</a></li>
+        <li class="py-2 border-bottom"><a href="product.html">Products</a></li>
+        <li class="py-2 border-bottom"><a href="blog.html">Blog</a></li>
+        <li class="py-2"><a href="pages.html">Pages</a></li>
+      </ul>
+    </div>
+
+    <!-- MOBILE PHONE BAR -->
+    <div
+      class="mobile-phone-bar d-lg-none text-center py-2 border-bottom bg-white"
+    >
+      <i class="fa-solid fa-headset text-brown me-2"></i>
+      <span class="fw-semibold">(220) 123 456 7890</span>
+    </div>
+
+    <header class="site-header d-none d-lg-block">
+      <div class="container-fluid py-2 border-bottom bg-white">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+              class="logo-img"
+              alt="Jelwo Logo"
+            />
+            <span class="text-muted small"
+              >Free UK standard delivery on all orders.</span
+            >
+          </div>
+
+          <div class="search-box position-relative d-none d-md-block">
+            <input
+              type="text"
+              class="form-control rounded-pill ps-4"
+              placeholder="Search product..."
+            />
+            <i
+              class="fa fa-search position-absolute top-50 end-0 translate-middle-y pe-3 text-muted"
+            ></i>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <a href="login.html" class="user-link">
+              <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="wishlist.html" class="user-link">
+              <span class="wishlist-btn"
+                ><i class="fa-regular fa-heart"></i>
+                <span class="wishlist-count">(0)</span>
+              </span>
+            </a>
+
+            <span class="cart-btn" id="openCart">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-count">(0)</span>
+            </span>
+
+            <!-- Overlay -->
+            <div class="cart-overlay" id="cartOverlay"></div>
+
+            <!-- Cart Offcanvas -->
+            <div class="cart-drawer" id="cartDrawer">
+              <!-- Top Offer -->
+              <div class="cart-offer">
+                New customers save 10% with code <strong>WELCOME10</strong>
+              </div>
+
+              <!-- Header -->
+              <div class="cart-header">
+                <h3>My shopping cart</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+              </div>
+
+              <!-- Empty Cart Content -->
+              <div class="cart-body" id="cartBody">
+                <!-- Cart items will be injected here -->
+              </div>
+
+              <div class="cart-footer p-3">
+                <button class="continue-btn w-100 mb-2" onclick="goToCart()">
+                  CONTINUE
+                </button>
+                <button
+                  class="continue-btn outline w-100"
+                  onclick="closeDrawer()"
+                >
+                  CONTINUE SHOPPING
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <span class="me-3 d-flex align-items-center"
+            ><i class="fa-solid fa-headset me-2 text-brown"></i>(220) 123 456
+            7890</span
+          >
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-3 fw-semibold text-uppercase small">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="product.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="pages.html">Pages</a>
+              </li>
+            </ul>
+          </div>
+
+          <span
+            class="d-flex align-items-center ms-3 fw-semibold text-uppercase"
+            ><i class="fa-solid fa-house-chimney me-2 text-brown"></i>Free Try
+            at Home</span
+          >
+        </div>
+      </nav>
+    </header>
+
+    <section class="product-page container py-5">
+      <div class="row">
+        <!-- LEFT: IMAGE GALLERY -->
+        <div class="col-lg-6">
+          <!-- Main Image -->
+          <div class="main-image text-center mb-4">
+            <img
+              id="mainProductImage"
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=1920"
+              class="img-fluid"
+              alt="Product"
+            />
+          </div>
+
+          <!-- Thumbnails -->
+          <div class="thumb-row d-flex gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=1920"
+              class="thumb active-thumb"
+              onclick="changeImage(this)"
+            />
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-47.jpg?v=1742445430&width=300"
+              class="thumb"
+              onclick="changeImage(this)"
+            />
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-48.jpg?v=1742445430&width=300"
+              class="thumb"
+              onclick="changeImage(this)"
+            />
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-49.jpg?v=1742445430&width=300"
+              class="thumb"
+              onclick="changeImage(this)"
+            />
+          </div>
+        </div>
+
+        <!-- RIGHT: PRODUCT DETAILS -->
+        <div class="col-lg-6 ps-lg-5">
+          <h2 class="product-title">Drop gold earrings</h2>
+
+          <div class="rating small mb-2">
+            ⭐⭐⭐⭐⭐ <span class="text-muted">No reviews</span>
+          </div>
+
+          <!-- Price -->
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <h3 class="price">Rs. 14.00</h3>
+            <p class="old-price mb-0">Rs. 44.00</p>
+            <span class="badge bg-success">Sale 68%</span>
+          </div>
+
+          <p class="text-muted small">
+            Tax included. Shipping calculated at checkout.
+          </p>
+
+          <!-- Stock -->
+          <p class="text-success fw-semibold">
+            <i class="fa-solid fa-circle"></i> 16 in stock
+          </p>
+
+          <!-- Description -->
+          <p class="description">
+            Care for fiber: 30% more recycled polyester. We label garments
+            manufactured using environmentally friendly technologies and raw
+            materials with the Join Life label.
+          </p>
+
+          <!-- Countdown -->
+          <div class="countdown-box p-2 mb-3 text-center">
+            <strong>Hurry up! Sale ends in:</strong>
+            <span id="timer" class="ms-3 text-danger fw-bold"
+              >00 : 00 : 00</span
+            >
+          </div>
+
+          <!-- Color Options -->
+          <p class="mb-1"><strong>Color:</strong> Brown</p>
+          <div class="color-options mb-3">
+            <button class="color-btn active">BROWN</button>
+            <button class="color-btn">GOLD</button>
+            <button class="color-btn">ORANGE</button>
+          </div>
+
+          <!-- Quantity Selector -->
+          <div class="qty-box d-flex align-items-center mb-3">
+            <button class="qty-btn" onclick="changeQty(-1)">-</button>
+            <input
+              type="text"
+              value="1"
+              class="qty-input"
+              id="productQty"
+              readonly
+            />
+            <button class="qty-btn" onclick="changeQty(1)">+</button>
+          </div>
+
+          <!-- Buttons -->
+          <div class="d-flex gap-3 mb-3">
+            <button class="btn add-cart-btn flex-fill" onclick="addToCart()">
+              ADD TO CART
+            </button>
+
+            <button class="btn buy-btn flex-fill">BUY IT NOW</button>
+          </div>
+
+          <!-- Extra Links -->
+          <div class="extra-links d-flex gap-4 mb-4">
+            <span class="wishlist-btn" onclick="toggleWishlist()">
+              <i class="fa-regular fa-heart"></i>
+              <span class="wishlist-count">(0)</span>
+            </span>
+
+            <span><i class="fa-regular fa-ruler me-2"></i>Sizeguide</span>
+            <span
+              ><i class="fa-regular fa-pen-to-square me-2"></i>Question</span
+            >
+            <span><i class="fa-solid fa-share me-2"></i>Share</span>
+          </div>
+
+          <!-- Info -->
+          <p><strong>Delivery:</strong> Estimated delivery time: 5-7 days</p>
+          <p><strong>Returns:</strong> Within 45 days of purchase</p>
+          <p><strong>Sku:</strong> 445</p>
+
+          <!-- Payment Box -->
+          <div class="payment-box p-3 mt-3">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/visa.png"
+              width="50"
+            />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/master-card.png"
+              width="50"
+            />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/american-express.png"
+              width="50"
+            />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/paypal.png"
+              width="50"
+            />
+            <p class="mt-3 small text-muted">
+              Your payment information is processed securely. We do not store
+              credit card details nor have access to your credit card
+              information.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT TABS ================= -->
+    <section class="product-tabs container my-5">
+      <div class="tab-item">
+        <button class="tab-header">
+          Description <span class="tab-icon">+</span>
+        </button>
+        <div class="tab-content">
+          <p>
+            This is a premium-quality product crafted with excellent materials.
+            Designed for long-lasting durability and comfort.
+          </p>
+        </div>
+      </div>
+
+      <div class="tab-item">
+        <button class="tab-header">
+          Additional info <span class="tab-icon">+</span>
+        </button>
+        <div class="tab-content">
+          <p>Material: Gold plated<br />Weight: 12g<br />Made in India</p>
+        </div>
+      </div>
+
+      <div class="tab-item">
+        <button class="tab-header">
+          Return policies <span class="tab-icon">+</span>
+        </button>
+        <div class="tab-content">
+          <p>
+            Returns accepted within 45 days. Item must be unused and in original
+            packaging.
+          </p>
+        </div>
+      </div>
+
+      <div class="tab-item">
+        <button class="tab-header">
+          Review <span class="tab-icon">+</span>
+        </button>
+        <div class="tab-content">
+          <p>No reviews yet. Be the first to review!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-sections container my-5">
+      <!-- FIRST ROW -->
+      <div
+        class="promo-row d-flex flex-lg-row flex-column align-items-center mb-5"
+      >
+        <!-- IMAGE LEFT -->
+        <div class="promo-image">
+          <img
+            src="https://jelwo.myshopify.com/cdn/shop/files/product-about-img-1.jpg?v=1745823026&width=832"
+            alt="Product"
+          />
+        </div>
+
+        <!-- TEXT RIGHT -->
+        <div class="promo-text ms-lg-5 mt-4 mt-lg-0">
+          <h2 class="promo-title">New woman fashion arrivals</h2>
+          <p class="promo-desc">
+            As part of our mission create space for women to express their
+            sensuality without shame fear or the patriarchal gaze we're asking
+            women to invite us into their most intimate space.
+          </p>
+
+          <button class="promo-btn">SHOP NOW</button>
+        </div>
+      </div>
+
+      <!-- SECOND ROW -->
+      <div
+        class="promo-row d-flex flex-lg-row-reverse flex-column align-items-center"
+      >
+        <!-- IMAGE RIGHT -->
+        <div class="promo-image">
+          <img
+            src="https://jelwo.myshopify.com/cdn/shop/files/product-about-img-2.jpg?v=1745823024&width=832"
+            alt="Product"
+          />
+        </div>
+
+        <!-- TEXT LEFT -->
+        <div class="promo-text me-lg-5 mt-4 mt-lg-0">
+          <h2 class="promo-title">I make clothes make fashion</h2>
+          <p class="promo-desc">
+            As part of our mission create space for women to express their
+            sensuality without shame fear or the patriarchal gaze we're asking
+            women to invite us into their most intimate space.
+          </p>
+
+          <button class="promo-btn">SHOP NOW</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="recommended-section container my-5 py-5">
+      <!-- Section Header -->
+      <div class="text-center mb-5">
+        <p class="rec-subtitle">YOU MIGHT ALSO LIKE</p>
+        <h2 class="rec-title">Recommended product</h2>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="row justify-content-center g-4">
+        <!-- PRODUCT 1 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="rec-card text-center">
+            <div class="rec-img-box">
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-26.jpg?v=1741608272&width=352"
+                alt="product"
+                class="rec-img"
+              />
+            </div>
+
+            <div class="rec-info">
+              <p class="rec-category">JEWELRY</p>
+              <h5 class="rec-name">Diamond rings</h5>
+              <p class="rec-price">From Rs. 10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="rec-card text-center">
+            <div class="rec-img-box">
+              <span class="badge-discount">66%</span>
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-46.jpg?v=1741668328&width=352"
+                alt="product"
+                class="rec-img"
+              />
+            </div>
+
+            <div class="rec-info">
+              <p class="rec-category">JEWELRY</p>
+              <h5 class="rec-name">Drop earrings</h5>
+              <p class="rec-price">
+                From Rs. 15.00 <span class="rec-old-price">Rs. 44.00</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="rec-card text-center">
+            <div class="rec-img-box">
+              <span class="badge-discount">64%</span>
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-31.jpg?v=1741665663&width=352"
+                alt="product"
+                class="rec-img"
+              />
+            </div>
+
+            <div class="rec-info">
+              <p class="rec-category">JEWELRY</p>
+              <h5 class="rec-name">Floral gold bangle</h5>
+              <p class="rec-price">Rs. 28.00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="rec-card text-center">
+            <div class="rec-img-box">
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-51.jpg?v=1741668863&width=352"
+                alt="product"
+                class="rec-img"
+              />
+            </div>
+
+            <div class="rec-info">
+              <p class="rec-category">JEWELRY</p>
+              <h5 class="rec-name">Flower jhumka</h5>
+              <p class="rec-price">
+                Rs. 18.00 <span class="rec-old-price">Rs. 50.00</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="jelwo-footer pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- CONTACT -->
+          <div class="col-lg-4 col-md-6">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png"
+              class="footer-logo mb-3"
+              alt="Logo"
+            />
+
+            <p class="footer-text">
+              <i class="fa-solid fa-location-dot me-2"></i>
+              55 East 10th street, New York, NY 10003
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-phone me-2"></i> + (220) 123 456 7890
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-envelope me-2"></i> demo123546@gmail.com
+            </p>
+
+            <div class="footer-social d-flex gap-3 mt-4">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-pinterest-p"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+
+          <!-- INFORMATION -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Information</h5>
+            <ul class="footer-links">
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">FAQ’s</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <!-- PRIVACY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Privacy & Terms</h5>
+            <ul class="footer-links">
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Refund policy</a></li>
+              <li><a href="#">Shipping & Return</a></li>
+              <li><a href="#">Terms & Condition</a></li>
+            </ul>
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Category</h5>
+            <ul class="footer-links">
+              <li><a href="#">Rings</a></li>
+              <li><a href="#">Earring</a></li>
+              <li><a href="#">Pendant</a></li>
+              <li><a href="#">Necklaces</a></li>
+              <li><a href="#">Bracelets</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="row align-items-center mt-5 pt-4">
+          <div class="col-lg-4">
+            <h5 class="subscribe-title">Subscribe and get 15% discount.</h5>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="subscribe-wrapper d-flex">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter email"
+              />
+              <button class="subscribe-btn">SUBSCRIBE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="text-center mt-4 pt-3 footer-copy">
+          © 2025 by spacingtech
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function changeImage(img) {
+        document.getElementById("mainProductImage").src = img.src;
+
+        document
+          .querySelectorAll(".thumb")
+          .forEach((t) => t.classList.remove("active-thumb"));
+        img.classList.add("active-thumb");
+      }
+    </script>
+    <script>
+      function addToCart() {
+        const qty = parseInt(document.getElementById("productQty").value);
+
+        const product = {
+          id: 1,
+          name: "Drop gold earrings",
+          price: 14,
+          image:
+            "https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=300",
+          quantity: qty,
+        };
+
+        let cart = getCart();
+        const existingItem = cart.find((item) => item.id === product.id);
+
+        if (existingItem) {
+          existingItem.quantity += qty; // 🔥 KEY LINE
+        } else {
+          cart.push(product);
+        }
+
+        saveCart(cart);
+        updateCartCount();
+        renderCartDrawer();
+        openDrawer();
+      }
+    </script>
+
+    <script>
+      // ---------- WISHLIST HELPERS ----------
+      function getWishlist() {
+        return JSON.parse(localStorage.getItem("wishlist")) || [];
+      }
+
+      function saveWishlist(wishlist) {
+        localStorage.setItem("wishlist", JSON.stringify(wishlist));
+      }
+
+      // ---------- UPDATE WISHLIST COUNT ----------
+      function updateWishlistCount() {
+        const wishlist = getWishlist();
+        document.querySelectorAll(".wishlist-count").forEach((el) => {
+          el.innerText = `(${wishlist.length})`;
+        });
+      }
+
+      // ---------- TOGGLE WISHLIST ----------
+      function toggleWishlist() {
+        const product = {
+          id: 1,
+          name: "Drop gold earrings",
+          price: 14,
+          image:
+            "https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=300",
+        };
+
+        let wishlist = getWishlist();
+        const index = wishlist.findIndex((item) => item.id === product.id);
+
+        if (index > -1) {
+          // remove from wishlist
+          wishlist.splice(index, 1);
+          setHeart(false);
+        } else {
+          // add to wishlist
+          wishlist.push(product);
+          setHeart(true);
+        }
+
+        saveWishlist(wishlist);
+        updateWishlistCount();
+      }
+
+      // ---------- HEART ICON STATE ----------
+      function setHeart(active) {
+        document.querySelectorAll(".wishlist-btn i").forEach((icon) => {
+          icon.classList.toggle("fa-solid", active);
+          icon.classList.toggle("fa-regular", !active);
+          icon.style.color = active ? "red" : "";
+        });
+      }
+
+      // ---------- ON PAGE LOAD ----------
+      document.addEventListener("DOMContentLoaded", () => {
+        const wishlist = getWishlist();
+        updateWishlistCount();
+
+        // mark heart active if product already in wishlist
+        const exists = wishlist.some((item) => item.id === 1);
+        setHeart(exists);
+      });
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Simple JS for mobile footer toggles -->
+    <script>
+      // Toggle mobile footer sections
+      document.querySelectorAll(".footer-toggle").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const content = btn.nextElementSibling;
+          // if the next sibling is not the content (e.g., first block uses a different structure), try to find .footer-content
+          if (!content || !content.classList.contains("footer-content")) {
+            // find the following .footer-content sibling
+            let sibling = btn.nextElementSibling;
+            while (sibling && !sibling.classList.contains("footer-content")) {
+              sibling = sibling.nextElementSibling;
+            }
+            if (sibling) {
+              toggleDisplay(sibling, btn);
+            }
+          } else {
+            toggleDisplay(content, btn);
+          }
+        });
+      });
+
+      function toggleDisplay(el, btn) {
+        if (getComputedStyle(el).display === "none") {
+          el.style.display = "block";
+          btn.querySelector(".plus-icon") &&
+            (btn.querySelector(".plus-icon").textContent = "-");
+        } else {
+          el.style.display = "none";
+          btn.querySelector(".plus-icon") &&
+            (btn.querySelector(".plus-icon").textContent = "+");
+        }
+      }
+
+      // On page load ensure mobile-only contents are hidden
+      document.addEventListener("DOMContentLoaded", () => {
+        document
+          .querySelectorAll(".mobile-only .footer-content")
+          .forEach((el) => (el.style.display = "none"));
+      });
+
+      const openCart = document.getElementById("openCart");
+      const openCartMobile = document.getElementById("openCartMobile");
+      const closeCart = document.getElementById("closeCart");
+      const cartDrawer = document.getElementById("cartDrawer");
+      const cartOverlay = document.getElementById("cartOverlay");
+
+      function openDrawer() {
+        cartDrawer.classList.add("active");
+        cartOverlay.classList.add("active");
+      }
+
+      function closeDrawer() {
+        cartDrawer.classList.remove("active");
+        cartOverlay.classList.remove("active");
+      }
+
+      openCart && openCart.addEventListener("click", openDrawer);
+      openCartMobile && openCartMobile.addEventListener("click", openDrawer);
+      closeCart && closeCart.addEventListener("click", closeDrawer);
+      cartOverlay && cartOverlay.addEventListener("click", closeDrawer);
+    </script>
+
+    <script>
+      // ---------- CART HELPERS ----------
+      function getCart() {
+        return JSON.parse(localStorage.getItem("cart")) || [];
+      }
+
+      function saveCart(cart) {
+        localStorage.setItem("cart", JSON.stringify(cart));
+      }
+
+      // ---------- UPDATE CART COUNT ----------
+      function updateCartCount() {
+        const cart = getCart();
+        const totalQty = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+        document.querySelectorAll(".cart-count").forEach((el) => {
+          el.innerText = `(${totalQty})`;
+        });
+      }
+
+      // ---------- RENDER CART DRAWER ----------
+      function renderCartDrawer() {
+        const cart = getCart();
+        const cartBody = document.getElementById("cartBody");
+
+        if (!cartBody) return;
+
+        if (cart.length === 0) {
+          cartBody.innerHTML = `<p class="text-center">Your cart is empty</p>`;
+          return;
+        }
+
+        cartBody.innerHTML = cart
+          .map(
+            (item) => `
+        <div class="cart-item d-flex align-items-center gap-3 mb-3">
+          <img src="${item.image}" width="60" />
+          <div class="flex-grow-1">
+            <p class="mb-1 fw-semibold">${item.name}</p>
+            <p class="small mb-0">Qty: ${item.quantity}</p>
+          </div>
+          <strong>Rs. ${item.price * item.quantity}</strong>
+        </div>
+      `
+          )
+          .join("");
+      }
+
+      // ---------- GO TO CART ----------
+      function goToCart() {
+        window.location.href = "view_cart.html";
+      }
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        updateCartCount();
+        renderCartDrawer();
+      });
+    </script>
+    <script>
+      function changeQty(amount) {
+        const qtyInput = document.getElementById("productQty");
+        let currentQty = parseInt(qtyInput.value);
+
+        currentQty += amount;
+
+        if (currentQty < 1) currentQty = 1;
+
+        qtyInput.value = currentQty;
+      }
+    </script>
+  </body>
+</html>

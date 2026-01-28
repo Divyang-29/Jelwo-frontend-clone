@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="collections.css" />
+  </head>
+
+  <body>
+    <!-- ================= MOBILE NAV ================= -->
+    <div
+      class="mobile-nav d-lg-none d-flex justify-content-between align-items-center px-2 py-2 border-bottom bg-white"
+    >
+      <button
+        class="btn p-0 m-0"
+        data-bs-toggle="collapse"
+        data-bs-target="#mobileMenu"
+      >
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
+
+      <img
+        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+        class="logo-mobile"
+        alt="Jelwo Logo"
+      />
+
+      <div class="d-flex align-items-center gap-1">
+        <i class="fa-solid fa-bag-shopping fs-4"></i>
+        <span>(0)</span>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU COLLAPSE -->
+    <div class="collapse bg-white border-bottom" id="mobileMenu">
+      <ul class="list-unstyled p-3 fs-5">
+        <li class="py-2 border-bottom"><a href="index.html">Home</a></li>
+        <li class="py-2 border-bottom"><a href="shop.html">Shop</a></li>
+        <li class="py-2 border-bottom"><a href="product.html">Products</a></li>
+        <li class="py-2 border-bottom"><a href="blog.html">Blog</a></li>
+        <li class="py-2"><a href="pages.html">Pages</a></li>
+      </ul>
+    </div>
+
+    <!-- MOBILE PHONE BAR -->
+    <div
+      class="mobile-phone-bar d-lg-none text-center py-2 border-bottom bg-white"
+    >
+      <i class="fa-solid fa-headset text-brown me-2"></i>
+      <span class="fw-semibold">(220) 123 456 7890</span>
+    </div>
+
+    <header class="site-header d-none d-lg-block">
+      <div class="container-fluid py-2 border-bottom bg-white">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+              class="logo-img"
+              alt="Jelwo Logo"
+            />
+            <span class="text-muted small"
+              >Free UK standard delivery on all orders.</span
+            >
+          </div>
+
+          <div class="search-box position-relative d-none d-md-block">
+            <input
+              type="text"
+              class="form-control rounded-pill ps-4"
+              placeholder="Search product..."
+            />
+            <i
+              class="fa fa-search position-absolute top-50 end-0 translate-middle-y pe-3 text-muted"
+            ></i>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <a href="login.html" class="user-link">
+              <i class="fa-regular fa-user"></i>
+            </a>
+            <span><i class="fa-regular fa-heart"></i> (0)</span>
+            <span><i class="fa-solid fa-bag-shopping"></i> (0)</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <span class="me-3 d-flex align-items-center"
+            ><i class="fa-solid fa-headset me-2 text-brown"></i>(220) 123 456
+            7890</span
+          >
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-3 fw-semibold text-uppercase small">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="product.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="pages.html">Pages</a>
+              </li>
+            </ul>
+          </div>
+
+          <span
+            class="d-flex align-items-center ms-3 fw-semibold text-uppercase"
+            ><i class="fa-solid fa-house-chimney me-2 text-brown"></i>Free Try
+            at Home</span
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p>HOME - 14K, 58.3%</p>
+        <h1>14K, 58.3%</h1>
+      </div>
+    </section>
+
+    <!-- MOBILE / TABLET FILTER -->
+    <div class="mobile-filter-wrapper d-lg-none">
+      <!-- Filter Toggle Bar -->
+      <div
+        class="filter-toggle d-flex justify-content-between align-items-center px-3 py-3"
+      >
+        <span class="fw-semibold">
+          <i class="fa-solid fa-filter me-2"></i> Filter
+        </span>
+        <i class="fa-solid fa-bars filter-hamburger"></i>
+      </div>
+
+      <!-- Filter Content (Hidden by default) -->
+    </div>
+
+    <!-- ================= PRODUCT GRID ================= -->
+    <section class="shop-section container my-5">
+      <div class="row">
+        <!-- ================= FILTER SIDEBAR ================= -->
+        <aside class="col-lg-3 filter-sidebar">
+          <!-- Categories -->
+          <div class="filter-box mb-4">
+            <h6 class="filter-title">Categories</h6>
+            <ul class="filter-list">
+              <li>
+                <input type="checkbox" class="filter-category" value="Rings" />
+                Rings
+              </li>
+              <li>
+                <input
+                  type="checkbox"
+                  class="filter-category"
+                  value="Earrings"
+                />
+                Earrings
+              </li>
+              <li>
+                <input
+                  type="checkbox"
+                  class="filter-category"
+                  value="Bracelets"
+                />
+                Bracelets
+              </li>
+              <li>
+                <input
+                  type="checkbox"
+                  class="filter-category"
+                  value="Necklaces"
+                />
+                Necklaces
+              </li>
+            </ul>
+          </div>
+
+          <!-- Availability -->
+          <div class="filter-box mb-4">
+            <h6 class="filter-title">Availability</h6>
+            <label><input type="checkbox" id="inStockOnly" /> In stock</label>
+          </div>
+
+          <!-- Price -->
+          <div class="filter-box mb-4">
+            <h6 class="filter-title">Price</h6>
+            <input type="range" id="priceRange" min="0" max="30" value="30" />
+            <p class="small">Up to Rs. <span id="priceValue">30</span></p>
+          </div>
+
+          <!-- Color -->
+          <div class="filter-box">
+            <h6 class="filter-title">Color</h6>
+            <div class="color-filter">
+              <span class="color-dot gold" data-color="Gold"></span>
+              <span class="color-dot silver" data-color="Silver"></span>
+              <span class="color-dot brown" data-color="Brown"></span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= PRODUCT GRID ================= -->
+        <div class="col-lg-9">
+          <!-- SORT + GRID CONTROLS -->
+          <div
+            class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2"
+          >
+            <!-- SORT -->
+            <select id="sortSelect" class="form-select w-auto">
+              <option value="" disabled selected hidden>Sort by</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="az">Name: A to Z</option>
+              <option value="za">Name: Z to A</option>
+              <option value="popularity">Popularity</option>
+            </select>
+
+            <!-- GRID LAYOUT -->
+            <div class="grid-switcher">
+              <button class="grid-btn" data-cols="1">
+                <i class="fa-solid fa-bars"></i>
+              </button>
+              <button class="grid-btn" data-cols="2">
+                <i class="fa-solid fa-table-cells-large"></i>
+              </button>
+              <button class="grid-btn active" data-cols="3">
+                <i class="fa-solid fa-table-cells"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="row g-4" id="productGrid">
+            <!-- PRODUCT CARD -->
+            <div
+              class="col-md-4 product-card"
+              data-category="Earrings"
+              data-price="14"
+              data-color="Gold"
+              data-stock="true"
+            >
+              <div class="product-box">
+                <img
+                  src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=352"
+                />
+                <h6>Drop Gold Earrings</h6>
+                <p class="price">Rs. 14.00</p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-4 product-card"
+              data-category="Rings"
+              data-price="28"
+              data-color="Gold"
+              data-stock="true"
+            >
+              <div class="product-box">
+                <img
+                  src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-31.jpg?v=1741665663&width=352"
+                />
+                <h6>Floral Gold Ring</h6>
+                <p class="price">Rs. 28.00</p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-4 product-card"
+              data-category="Bracelets"
+              data-price="18"
+              data-color="Silver"
+              data-stock="false"
+            >
+              <div class="product-box">
+                <img
+                  src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-51.jpg?v=1741668863&width=352"
+                />
+                <h6>Silver Bracelet</h6>
+                <p class="price">Rs. 18.00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="jelwo-footer pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- CONTACT -->
+          <div class="col-lg-4 col-md-6">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png"
+              class="footer-logo mb-3"
+              alt="Logo"
+            />
+
+            <p class="footer-text">
+              <i class="fa-solid fa-location-dot me-2"></i>
+              55 East 10th street, New York, NY 10003
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-phone me-2"></i> + (220) 123 456 7890
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-envelope me-2"></i> demo123546@gmail.com
+            </p>
+
+            <div class="footer-social d-flex gap-3 mt-4">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-pinterest-p"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+
+          <!-- INFORMATION -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Information</h5>
+            <ul class="footer-links">
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">FAQ’s</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <!-- PRIVACY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Privacy & Terms</h5>
+            <ul class="footer-links">
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Refund policy</a></li>
+              <li><a href="#">Shipping & Return</a></li>
+              <li><a href="#">Terms & Condition</a></li>
+            </ul>
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Category</h5>
+            <ul class="footer-links">
+              <li><a href="#">Rings</a></li>
+              <li><a href="#">Earring</a></li>
+              <li><a href="#">Pendant</a></li>
+              <li><a href="#">Necklaces</a></li>
+              <li><a href="#">Bracelets</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="row align-items-center mt-5 pt-4">
+          <div class="col-lg-4">
+            <h5 class="subscribe-title">Subscribe and get 15% discount.</h5>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="subscribe-wrapper d-flex">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter email"
+              />
+              <button class="subscribe-btn">SUBSCRIBE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="text-center mt-4 pt-3 footer-copy">
+          © 2025 by spacingtech
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      const products = document.querySelectorAll(".product-card");
+      const priceRange = document.getElementById("priceRange");
+      const priceValue = document.getElementById("priceValue");
+      const inStockOnly = document.getElementById("inStockOnly");
+      const categoryCheckboxes = document.querySelectorAll(".filter-category");
+      const colorDots = document.querySelectorAll(".color-dot");
+
+      let selectedColor = null;
+
+      priceRange.addEventListener("input", () => {
+        priceValue.textContent = priceRange.value;
+        filterProducts();
+      });
+
+      inStockOnly.addEventListener("change", filterProducts);
+      categoryCheckboxes.forEach((cb) =>
+        cb.addEventListener("change", filterProducts)
+      );
+
+      colorDots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+          selectedColor = dot.dataset.color;
+          filterProducts();
+        });
+      });
+
+      function filterProducts() {
+        const maxPrice = parseInt(priceRange.value);
+        const inStock = inStockOnly.checked;
+        const selectedCategories = [...categoryCheckboxes]
+          .filter((cb) => cb.checked)
+          .map((cb) => cb.value);
+
+        products.forEach((product) => {
+          const price = parseInt(product.dataset.price);
+          const category = product.dataset.category;
+          const color = product.dataset.color;
+          const stock = product.dataset.stock === "true";
+
+          let show = true;
+
+          if (price > maxPrice) show = false;
+          if (inStock && !stock) show = false;
+          if (
+            selectedCategories.length &&
+            !selectedCategories.includes(category)
+          )
+            show = false;
+          if (selectedColor && color !== selectedColor) show = false;
+
+          product.style.display = show ? "block" : "none";
+        });
+      }
+    </script>
+    <script>
+      const sortSelect = document.getElementById("sortSelect");
+      const productGrid = document.getElementById("productGrid");
+      const gridButtons = document.querySelectorAll(".grid-btn");
+
+      let productsArray = Array.from(
+        document.querySelectorAll(".product-card")
+      );
+
+      /* SORT FUNCTION */
+      sortSelect.addEventListener("change", () => {
+        if (!sortSelect.value) return;
+
+        let sortedProducts = [...productsArray];
+
+        if (sortSelect.value === "price-low") {
+          sortedProducts.sort((a, b) => a.dataset.price - b.dataset.price);
+        }
+
+        if (sortSelect.value === "price-high") {
+          sortedProducts.sort((a, b) => b.dataset.price - a.dataset.price);
+        }
+
+        if (sortSelect.value === "az") {
+          sortedProducts.sort((a, b) =>
+            a
+              .querySelector("h6")
+              .innerText.localeCompare(b.querySelector("h6").innerText)
+          );
+        }
+
+        if (sortSelect.value === "za") {
+          sortedProducts.sort((a, b) =>
+            b
+              .querySelector("h6")
+              .innerText.localeCompare(a.querySelector("h6").innerText)
+          );
+        }
+
+        if (sortSelect.value === "popularity") {
+          sortedProducts.sort(() => Math.random() - 0.5); // demo popularity
+        }
+
+        productGrid.innerHTML = "";
+        sortedProducts.forEach((p) => productGrid.appendChild(p));
+      });
+
+      /* GRID SWITCH */
+      gridButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          gridButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+
+          productGrid.classList.remove("grid-1", "grid-2", "grid-3");
+          productGrid.classList.add(`grid-${btn.dataset.cols}`);
+        });
+      });
+
+      /* DEFAULT GRID = 3 */
+      productGrid.classList.add("grid-3");
+    </script>
+
+    <div class="filter-overlay" id="filterOverlay"></div>
+  </body>
+</html>

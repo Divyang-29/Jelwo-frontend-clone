@@ -1,0 +1,544 @@
+!<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- ======= Custom CSS (internal for a single file) ======= -->
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="wishlist.css" />
+  </head>
+  <body>
+    <div
+      class="mobile-nav d-lg-none d-flex justify-content-between align-items-center px-2 py-2 border-bottom bg-white"
+    >
+      <!-- Hamburger -->
+      <button
+        class="btn p-0 m-0"
+        data-bs-toggle="collapse"
+        data-bs-target="#mobileMenu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
+
+      <!-- Logo -->
+      <img
+        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+        class="logo-mobile"
+        alt="Jelwo Logo"
+      />
+
+      <!-- Cart -->
+      <div class="d-flex align-items-center gap-1">
+        <i class="fa-solid fa-bag-shopping fs-4"></i>
+        <span>(0)</span>
+      </div>
+    </div>
+
+    <!-- MOBILE COLLAPSE MENU -->
+    <div class="collapse bg-white border-bottom" id="mobileMenu">
+      <ul class="list-unstyled p-3 fs-5">
+        <li class="py-2 border-bottom">
+          <a href="index.html" class="text-dark text-decoration-none">Home</a>
+        </li>
+        <li class="py-2 border-bottom">
+          <a href="shop.html" class="text-dark text-decoration-none">Shop</a>
+        </li>
+        <li class="py-2 border-bottom">
+          <a href="product.html" class="text-dark text-decoration-none"
+            >Products</a
+          >
+        </li>
+        <li class="py-2 border-bottom">
+          <a href="blog.html" class="text-dark text-decoration-none">Blog</a>
+        </li>
+        <li class="py-2">
+          <a href="blog.html" class="text-dark text-decoration-none">Pages</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Mobile Phone Bar -->
+    <div
+      class="mobile-phone-bar d-lg-none text-center py-2 border-bottom bg-white"
+    >
+      <i class="fa-solid fa-headset text-brown me-2"></i>
+      <span class="fw-semibold">(220) 123 456 7890</span>
+    </div>
+
+    <!-- DESKTOP HEADER -->
+    <header class="site-header d-none d-lg-block">
+      <div class="container-fluid py-2 border-bottom bg-white">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+              class="logo-img"
+              alt="Jelwo Logo"
+            />
+            <span class="text-muted small"
+              >Free UK standard delivery on all orders.</span
+            >
+          </div>
+
+          <div class="search-box position-relative d-none d-md-block">
+            <input
+              type="text"
+              class="form-control rounded-pill ps-4"
+              placeholder="Search product..."
+            />
+            <i
+              class="fa fa-search position-absolute top-50 end-0 translate-middle-y pe-3 text-muted"
+            ></i>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <a href="login.html" class="user-link">
+              <i class="fa-regular fa-user"></i>
+            </a>
+
+            
+            <span><i class="fa-solid fa-bag-shopping"></i> (0)</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <span class="me-3 d-flex align-items-center"
+            ><i class="fa-solid fa-headset me-2 text-brown"></i>(220) 123 456
+            7890</span
+          >
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-3 fw-semibold text-uppercase small">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="product.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="pages.html">Pages</a>
+              </li>
+            </ul>
+          </div>
+
+          <span
+            class="d-flex align-items-center ms-3 fw-semibold text-uppercase"
+            ><i class="fa-solid fa-house-chimney me-2 text-brown"></i>Free Try
+            at Home</span
+          >
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p>HOME - WISHLIST</p>
+        <h1>WISHLIST</h1>
+      </div>
+    </section>
+
+    <section class="wishlist-section container my-5">
+      <div id="wishlistContainer" class="row justify-content-center g-4"></div>
+
+      <div id="wishlistEmpty" class="wishlist-empty text-center d-none">
+        <p>
+          Your wishlist is empty
+          <a href="product.html">return to store</a>
+        </p>
+      </div>
+    </section>
+
+    <footer class="jelwo-footer pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- CONTACT (desktop shows full block; mobile will show heading + collapse) -->
+          <div class="col-lg-4 col-md-6">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png"
+              class="footer-logo mb-3"
+              alt="Logo"
+            />
+            <div class="desktop-only">
+              <p class="footer-text">
+                <i class="fa-solid fa-location-dot text-brown me-2"></i>55 East
+                10th street, new york,<br />ny 10003, united states
+              </p>
+              <p class="footer-text">
+                <i class="fa-solid fa-phone text-brown me-2"></i>+ (220) 123 456
+                7890
+              </p>
+              <p class="footer-text">
+                <i class="fa-solid fa-envelope text-brown me-2"></i
+                >demo123546@gmail.com
+              </p>
+            </div>
+
+            <!-- mobile collapsible header -->
+            <button class="footer-toggle mobile-only" type="button">
+              Visit store <span class="plus-icon">+</span>
+            </button>
+            <div class="footer-content mobile-only" style="display: none">
+              <p class="footer-text">
+                <i class="fa-solid fa-location-dot text-brown me-2"></i>55 East
+                10th street, new york, ny 10003, united states
+              </p>
+              <p class="footer-text">
+                <i class="fa-solid fa-phone text-brown me-2"></i>+ (220) 123 456
+                7890
+              </p>
+              <p class="footer-text">
+                <i class="fa-solid fa-envelope text-brown me-2"></i
+                >demo123546@gmail.com
+              </p>
+            </div>
+
+            <div class="footer-social d-flex gap-3 mt-4">
+              <div class="social-circle">
+                <i class="fa-brands fa-facebook-f"></i>
+              </div>
+              <div class="social-circle">
+                <i class="fa-brands fa-x-twitter"></i>
+              </div>
+              <div class="social-circle">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <div class="social-circle">
+                <i class="fa-brands fa-pinterest-p"></i>
+              </div>
+              <div class="social-circle">
+                <i class="fa-brands fa-youtube"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- INFORMATION -->
+          <div class="col-lg-2 col-md-6">
+            <div class="desktop-only">
+              <h5 class="footer-heading">Information</h5>
+              <ul class="footer-links">
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Faq’s</a></li>
+                <li><a href="#">News</a></li>
+              </ul>
+            </div>
+
+            <button class="footer-toggle mobile-only" type="button">
+              Information <span class="plus-icon">+</span>
+            </button>
+            <ul
+              class="footer-links footer-content mobile-only"
+              style="display: none"
+            >
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">Faq’s</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <!-- PRIVACY & TERMS -->
+          <div class="col-lg-3 col-md-6">
+            <div class="desktop-only">
+              <h5 class="footer-heading">Privacy & terms</h5>
+              <ul class="footer-links">
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Refund policy</a></li>
+                <li><a href="#">Shipping & return</a></li>
+                <li><a href="#">Terms & condition</a></li>
+              </ul>
+            </div>
+
+            <button class="footer-toggle mobile-only" type="button">
+              Privacy & terms <span class="plus-icon">+</span>
+            </button>
+            <ul
+              class="footer-links footer-content mobile-only"
+              style="display: none"
+            >
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Refund policy</a></li>
+              <li><a href="#">Shipping & return</a></li>
+              <li><a href="#">Terms & condition</a></li>
+            </ul>
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="col-lg-3 col-md-6">
+            <div class="desktop-only">
+              <h5 class="footer-heading">Category</h5>
+              <ul class="footer-links">
+                <li><a href="#">Rings</a></li>
+                <li><a href="#">Earring</a></li>
+                <li><a href="#">Pendant</a></li>
+                <li><a href="#">Necklaces</a></li>
+                <li><a href="#">Bracelets</a></li>
+              </ul>
+            </div>
+
+            <button class="footer-toggle mobile-only" type="button">
+              Category <span class="plus-icon">+</span>
+            </button>
+            <ul
+              class="footer-links footer-content mobile-only"
+              style="display: none"
+            >
+              <li><a href="#">Rings</a></li>
+              <li><a href="#">Earring</a></li>
+              <li><a href="#">Pendant</a></li>
+              <li><a href="#">Necklaces</a></li>
+              <li><a href="#">Bracelets</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE ROW -->
+        <div class="row align-items-center mt-5 pt-4">
+          <div class="col-lg-4">
+            <h5 class="subscribe-title">Subscribe and get 15% discount.</h5>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="subscribe-wrapper d-flex">
+              <input
+                type="email"
+                class="form-control subscribe-input"
+                placeholder="Enter your email"
+              />
+              <button class="subscribe-btn">SUBSCRIBE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAYMENT ICONS -->
+        <div class="d-flex justify-content-center gap-3 mt-4 payment-icons">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/visa.png"
+            alt="visa"
+          />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/master-card.png"
+            alt="master"
+          />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/american-express.png"
+            alt="amex"
+          />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/paypal.png"
+            alt="paypal"
+          />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0680/4150/7113/files/discover.png"
+            alt="discover"
+          />
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="text-center mt-4 pt-3 footer-copy">
+          Copyright © 2025 by spacingtech
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Simple JS for mobile footer toggles -->
+    <script>
+      // Toggle mobile footer sections
+      document.querySelectorAll(".footer-toggle").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const content = btn.nextElementSibling;
+          // if the next sibling is not the content (e.g., first block uses a different structure), try to find .footer-content
+          if (!content || !content.classList.contains("footer-content")) {
+            // find the following .footer-content sibling
+            let sibling = btn.nextElementSibling;
+            while (sibling && !sibling.classList.contains("footer-content")) {
+              sibling = sibling.nextElementSibling;
+            }
+            if (sibling) {
+              toggleDisplay(sibling, btn);
+            }
+          } else {
+            toggleDisplay(content, btn);
+          }
+        });
+      });
+
+      function toggleDisplay(el, btn) {
+        if (getComputedStyle(el).display === "none") {
+          el.style.display = "block";
+          btn.querySelector(".plus-icon") &&
+            (btn.querySelector(".plus-icon").textContent = "-");
+        } else {
+          el.style.display = "none";
+          btn.querySelector(".plus-icon") &&
+            (btn.querySelector(".plus-icon").textContent = "+");
+        }
+      }
+
+      // On page load ensure mobile-only contents are hidden
+      document.addEventListener("DOMContentLoaded", () => {
+        document
+          .querySelectorAll(".mobile-only .footer-content")
+          .forEach((el) => (el.style.display = "none"));
+      });
+    </script>
+    <script>
+      // ---------- WISHLIST HELPERS ----------
+      function getWishlist() {
+        return JSON.parse(localStorage.getItem("wishlist")) || [];
+      }
+
+      function saveWishlist(wishlist) {
+        localStorage.setItem("wishlist", JSON.stringify(wishlist));
+      }
+
+      // ---------- UPDATE WISHLIST COUNT ----------
+      function updateWishlistCount() {
+        const wishlist = getWishlist();
+        document.querySelectorAll(".wishlist-count").forEach((el) => {
+          el.innerText = `(${wishlist.length})`;
+        });
+      }
+
+      // ---------- TOGGLE WISHLIST ----------
+      function toggleWishlist() {
+        const product = {
+          id: 1,
+          name: "Drop gold earrings",
+          price: 14,
+          image:
+            "https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=300",
+        };
+
+        let wishlist = getWishlist();
+        const index = wishlist.findIndex((item) => item.id === product.id);
+
+        if (index > -1) {
+          // remove from wishlist
+          wishlist.splice(index, 1);
+          setHeart(false);
+        } else {
+          // add to wishlist
+          wishlist.push(product);
+          setHeart(true);
+        }
+
+        saveWishlist(wishlist);
+        updateWishlistCount();
+      }
+
+      // ---------- HEART ICON STATE ----------
+      function setHeart(active) {
+        document.querySelectorAll(".wishlist-btn i").forEach((icon) => {
+          icon.classList.toggle("fa-solid", active);
+          icon.classList.toggle("fa-regular", !active);
+          icon.style.color = active ? "red" : "";
+        });
+      }
+
+      // ---------- ON PAGE LOAD ----------
+      document.addEventListener("DOMContentLoaded", () => {
+        const wishlist = getWishlist();
+        updateWishlistCount();
+
+        // mark heart active if product already in wishlist
+        const exists = wishlist.some((item) => item.id === 1);
+        setHeart(exists);
+      });
+    </script>
+    <script>
+  function renderWishlist() {
+    const wishlist = getWishlist();
+    const container = document.getElementById("wishlistContainer");
+    const emptyBox = document.getElementById("wishlistEmpty");
+
+    container.innerHTML = "";
+
+    if (wishlist.length === 0) {
+      emptyBox.classList.remove("d-none");
+      return;
+    }
+
+    emptyBox.classList.add("d-none");
+
+    wishlist.forEach(item => {
+      container.innerHTML += `
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="wishlist-card text-center">
+            <div class="wishlist-img-box position-relative">
+              <span class="discount-badge">20%</span>
+              <img src="${item.image}" class="img-fluid" />
+            </div>
+
+            <div class="wishlist-info p-3">
+              <p class="category text-muted mb-1">Jewelry</p>
+              <h6 class="product-name">${item.name}</h6>
+
+              <div class="price-box mb-2">
+                <span class="price">Rs. ${item.price}</span>
+                <del class="old-price ms-2">Rs. 35.00</del>
+              </div>
+
+              <button class="remove-btn" onclick="removeFromWishlist(${item.id})">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+  }
+
+  function removeFromWishlist(id) {
+    let wishlist = getWishlist();
+    wishlist = wishlist.filter(item => item.id !== id);
+    saveWishlist(wishlist);
+    updateWishlistCount();
+    renderWishlist();
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    renderWishlist();
+  });
+</script>
+
+  </body>
+</html>

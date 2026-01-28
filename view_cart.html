@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="view_cart.css" />
+  </head>
+
+  <body>
+    <!-- ================= MOBILE NAV ================= -->
+    <div
+      class="mobile-nav d-lg-none d-flex justify-content-between align-items-center px-2 py-2 border-bottom bg-white"
+    >
+      <button
+        class="btn p-0 m-0"
+        data-bs-toggle="collapse"
+        data-bs-target="#mobileMenu"
+      >
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
+
+      <img
+        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+        class="logo-mobile"
+        alt="Jelwo Logo"
+      />
+
+      <div class="d-flex align-items-center gap-1">
+        <i class="fa-solid fa-bag-shopping fs-4"></i>
+        <span class="cart-count">(0)</span>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU COLLAPSE -->
+    <div class="collapse bg-white border-bottom" id="mobileMenu">
+      <ul class="list-unstyled p-3 fs-5">
+        <li class="py-2 border-bottom"><a href="index.html">Home</a></li>
+        <li class="py-2 border-bottom"><a href="shop.html">Shop</a></li>
+        <li class="py-2 border-bottom"><a href="product.html">Products</a></li>
+        <li class="py-2 border-bottom"><a href="blog.html">Blog</a></li>
+        <li class="py-2"><a href="pages.html">Pages</a></li>
+      </ul>
+    </div>
+
+    <!-- MOBILE PHONE BAR -->
+    <div
+      class="mobile-phone-bar d-lg-none text-center py-2 border-bottom bg-white"
+    >
+      <i class="fa-solid fa-headset text-brown me-2"></i>
+      <span class="fw-semibold">(220) 123 456 7890</span>
+    </div>
+
+    <header class="site-header d-none d-lg-block">
+      <div class="container-fluid py-2 border-bottom bg-white">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+              class="logo-img"
+              alt="Jelwo Logo"
+            />
+            <span class="text-muted small"
+              >Free UK standard delivery on all orders.</span
+            >
+          </div>
+
+          <div class="search-box position-relative d-none d-md-block">
+            <input
+              type="text"
+              class="form-control rounded-pill ps-4"
+              placeholder="Search product..."
+            />
+            <i
+              class="fa fa-search position-absolute top-50 end-0 translate-middle-y pe-3 text-muted"
+            ></i>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <a href="login.html" class="user-link">
+              <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="wishlist.html" class="user-link">
+              <span><i class="fa-regular fa-heart"></i> (0)</span>
+            </a>
+            <span
+              ><i class="fa-solid fa-bag-shopping"></i
+              ><span class="cart-count">(0)</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <span class="me-3 d-flex align-items-center"
+            ><i class="fa-solid fa-headset me-2 text-brown"></i>(220) 123 456
+            7890</span
+          >
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-3 fw-semibold text-uppercase small">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="product.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="pages.html">Pages</a>
+              </li>
+            </ul>
+          </div>
+
+          <span
+            class="d-flex align-items-center ms-3 fw-semibold text-uppercase"
+            ><i class="fa-solid fa-house-chimney me-2 text-brown"></i>Free Try
+            at Home</span
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p>HOME - Your Shopping Cart</p>
+        <h1>Your Shopping Cart</h1>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT GRID ================= -->
+
+    <section class="cart-section py-5">
+      <div class="container">
+        <!-- FREE SHIPPING BAR -->
+        <div class="free-shipping text-center mb-4">
+          <p class="mb-2 fw-semibold">
+            SPEND RS. 86.00 MORE AND GET FREE SHIPPING!
+          </p>
+          <div class="progress mx-auto">
+            <div class="progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="row">
+          <!-- CART ITEMS -->
+          <div class="col-lg-8">
+            <table class="table cart-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th class="text-center">Quantity</th>
+                  <th class="text-end">Total</th>
+                </tr>
+              </thead>
+
+              <tbody id="cartItems">
+                <!-- <tr>
+                  <td>
+                    <div class="d-flex gap-3 align-items-center">
+                      <img
+                        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-product-46.jpg?v=1742445430&width=300"
+                        class="cart-img"
+                      />
+                      <div>
+                        <h6 class="mb-1">Drop gold earrings</h6>
+                        <p class="mb-0 price">Rs. 14.00 <del>Rs. 44.00</del></p>
+                        <small>Color: Brown</small>
+                      </div>
+                    </div>
+                  </td>
+
+                  <td class="text-center">
+                    <div class="qty-box">
+                      <button>-</button>
+                      <span>1</span>
+                      <button>+</button>
+                    </div>
+                  </td>
+
+                  <td class="text-end fw-semibold">Rs. 14.00</td>
+                </tr> -->
+              </tbody>
+            </table>
+
+            <!-- DISCOUNT + NOTES -->
+            <div class="row mt-4">
+              <div class="col-md-6">
+                <div class="discount-box">
+                  <input type="text" placeholder="Discount code" />
+                  <button>→</button>
+                </div>
+              </div>
+
+              <div class="col-md-6 text-end">
+                <a href="product.html" class="btn return-btn">RETURN TO STORE</a>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label class="fw-semibold mb-2">Order special instructions</label>
+              <textarea
+                class="form-control"
+                rows="4"
+                placeholder="Order special instructions"
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- SUMMARY -->
+          <div class="col-lg-4">
+            <div class="summary-box">
+              <div class="d-flex justify-content-between mb-2">
+                <span>Subtotal</span>
+                <span class="fw-semibold">Rs. 14.00</span>
+              </div>
+
+              <p class="text-muted small">
+                Taxes, discounts and shipping calculated at checkout.
+              </p>
+
+              <button class="btn checkout-btn w-100">CHECKOUT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="jelwo-footer pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- CONTACT -->
+          <div class="col-lg-4 col-md-6">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png"
+              class="footer-logo mb-3"
+              alt="Logo"
+            />
+
+            <p class="footer-text">
+              <i class="fa-solid fa-location-dot me-2"></i>
+              55 East 10th street, New York, NY 10003
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-phone me-2"></i> + (220) 123 456 7890
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-envelope me-2"></i> demo123546@gmail.com
+            </p>
+
+            <div class="footer-social d-flex gap-3 mt-4">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-pinterest-p"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+
+          <!-- INFORMATION -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Information</h5>
+            <ul class="footer-links">
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">FAQ’s</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <!-- PRIVACY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Privacy & Terms</h5>
+            <ul class="footer-links">
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Refund policy</a></li>
+              <li><a href="#">Shipping & Return</a></li>
+              <li><a href="#">Terms & Condition</a></li>
+            </ul>
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Category</h5>
+            <ul class="footer-links">
+              <li><a href="#">Rings</a></li>
+              <li><a href="#">Earring</a></li>
+              <li><a href="#">Pendant</a></li>
+              <li><a href="#">Necklaces</a></li>
+              <li><a href="#">Bracelets</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="row align-items-center mt-5 pt-4">
+          <div class="col-lg-4">
+            <h5 class="subscribe-title">Subscribe and get 15% discount.</h5>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="subscribe-wrapper d-flex">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter email"
+              />
+              <button class="subscribe-btn">SUBSCRIBE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="text-center mt-4 pt-3 footer-copy">
+          © 2025 by spacingtech
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const cartItemsContainer = document.getElementById("cartItems");
+
+      function getCart() {
+        return JSON.parse(localStorage.getItem("cart")) || [];
+      }
+
+      function saveCart(cart) {
+        localStorage.setItem("cart", JSON.stringify(cart));
+      }
+
+      function updateCartCount() {
+        const cart = getCart();
+        let totalQty = 0;
+
+        cart.forEach((item) => {
+          totalQty += item.quantity;
+        });
+
+        document.querySelectorAll(".cart-count").forEach((el) => {
+          el.innerText = `(${totalQty})`;
+        });
+      }
+
+      function renderCart() {
+        const cart = getCart();
+        cartItemsContainer.innerHTML = "";
+        let subtotal = 0;
+
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML = `
+        <tr>
+          <td colspan="3" class="text-center py-4">
+            Your cart is empty
+          </td>
+        </tr>
+      `;
+        }
+
+        cart.forEach((item, index) => {
+          const total = item.price * item.quantity;
+          subtotal += total;
+
+          cartItemsContainer.innerHTML += `
+        <tr>
+          <td>
+            <div class="d-flex gap-3 align-items-center">
+              <img src="${item.image}" class="cart-img" />
+              <div>
+                <h6 class="mb-1">${item.name}</h6>
+                <p class="mb-0 price">Rs. ${item.price}</p>
+              </div>
+            </div>
+          </td>
+
+          <td class="text-center">
+            <div class="qty-box">
+              <button onclick="decreaseQty(${index})">-</button>
+              <span>${item.quantity}</span>
+              <button onclick="increaseQty(${index})">+</button>
+            </div>
+          </td>
+
+          <td class="text-end fw-semibold">Rs. ${total}</td>
+        </tr>
+      `;
+        });
+
+        document.querySelector(".summary-box span.fw-semibold").innerText =
+          "Rs. " + subtotal;
+
+        updateCartCount();
+      }
+
+      function increaseQty(index) {
+        const cart = getCart();
+        cart[index].quantity += 1;
+        saveCart(cart);
+        renderCart();
+      }
+
+      function decreaseQty(index) {
+        const cart = getCart();
+
+        if (cart[index].quantity > 1) {
+          cart[index].quantity -= 1;
+        } else {
+          cart.splice(index, 1);
+        }
+
+        saveCart(cart);
+        renderCart();
+      }
+
+      // 🔥 Initial load
+      renderCart();
+    </script>
+  </body>
+</html>

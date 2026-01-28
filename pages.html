@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="pages.css" />
+    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- ================= MOBILE NAV ================= -->
+    <div
+      class="mobile-nav d-lg-none d-flex justify-content-between align-items-center px-2 py-2 border-bottom bg-white"
+    >
+      <button
+        class="btn p-0 m-0"
+        data-bs-toggle="collapse"
+        data-bs-target="#mobileMenu"
+      >
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
+
+      <img
+        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+        class="logo-mobile"
+        alt="Jelwo Logo"
+      />
+
+      <div class="d-flex align-items-center gap-1">
+        <i class="fa-solid fa-bag-shopping fs-4"></i>
+        <span>(0)</span>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU COLLAPSE -->
+    <div class="collapse bg-white border-bottom" id="mobileMenu">
+      <ul class="list-unstyled p-3 fs-5">
+        <li class="py-2 border-bottom"><a href="index.html">Home</a></li>
+        <li class="py-2 border-bottom"><a href="shop.html">Shop</a></li>
+        <li class="py-2 border-bottom"><a href="product.html">Products</a></li>
+        <li class="py-2 border-bottom"><a href="blog.html">Blog</a></li>
+        <li class="py-2"><a href="pages.html">Pages</a></li>
+      </ul>
+    </div>
+
+    <!-- MOBILE PHONE BAR -->
+    <div
+      class="mobile-phone-bar d-lg-none text-center py-2 border-bottom bg-white"
+    >
+      <i class="fa-solid fa-headset text-brown me-2"></i>
+      <span class="fw-semibold">(220) 123 456 7890</span>
+    </div>
+
+    <header class="site-header d-none d-lg-block">
+      <div class="container-fluid py-2 border-bottom bg-white">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+              class="logo-img"
+              alt="Jelwo Logo"
+            />
+            <span class="text-muted small"
+              >Free UK standard delivery on all orders.</span
+            >
+          </div>
+
+          <div class="search-box position-relative d-none d-md-block">
+            <input
+              type="text"
+              class="form-control rounded-pill ps-4"
+              placeholder="Search product..."
+            />
+            <i
+              class="fa fa-search position-absolute top-50 end-0 translate-middle-y pe-3 text-muted"
+            ></i>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <a href="login.html" class="user-link">
+              <i class="fa-regular fa-user"></i>
+            </a>
+            <span><i class="fa-regular fa-heart"></i> (0)</span>
+            <span><i class="fa-solid fa-bag-shopping"></i> (0)</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <span class="me-3 d-flex align-items-center"
+            ><i class="fa-solid fa-headset me-2 text-brown"></i>(220) 123 456
+            7890</span
+          >
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-3 fw-semibold text-uppercase small">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="product.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="pages.html">Pages</a>
+              </li>
+            </ul>
+          </div>
+
+          <span
+            class="d-flex align-items-center ms-3 fw-semibold text-uppercase"
+            ><i class="fa-solid fa-house-chimney me-2 text-brown"></i>Free Try
+            at Home</span
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p>HOME - About us</p>
+        <h1>About us</h1>
+      </div>
+    </section>
+
+    <section class="about-story container py-5">
+      <!-- HEADER TEXT -->
+      <div class="text-center mb-4">
+        <p class="about-subtitle">SINCE 1982 OUR STORY</p>
+        <h2 class="about-title">Our about story</h2>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="story-image text-center mb-5">
+        <img
+          src="https://jelwo.myshopify.com/cdn/shop/files/about-us-1.jpg?v=1741691203"
+          alt="about story"
+          class="about-img"
+        />
+      </div>
+
+      <!-- THREE FEATURES -->
+      <div class="row text-center g-4 mb-5">
+        <!-- Feature 1 -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="feature-title">5,000+ HAPPY CUSTOMER</h5>
+          <p class="feature-text">
+            The customer’s perception is your reality.<br />
+            Your most unhappy customers are your<br />
+            greatest source of learning
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="feature-title">40 YEARS OF EXPERIENCES</h5>
+          <p class="feature-text">
+            Awards can give you a tremendous amount<br />
+            of encouragement to keep getting better, no<br />
+            matter how young or old you are.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="feature-title">40 YEARS OF EXPERIENCES</h5>
+          <p class="feature-text">
+            Lorem Ipsum is simply dummy text printing<br />
+            and typesetting
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial-story-section">
+      <!-- TOP TESTIMONIAL BOX -->
+      <div class="testimonial-box">
+        <!-- User Avatar -->
+        <div class="testimonial-avatar">
+          <img
+            src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-testi-1.jpg?v=1741598801&width=90"
+            alt="client"
+          />
+        </div>
+
+        <!-- Subtitle -->
+        <p class="testimonial-subtitle">WE LOVE OUR CLIENTS</p>
+
+        <!-- Text -->
+        <p class="testimonial-text">
+          It is a long established fact that a reader<br />
+          will be distracted when looking at its layout.
+        </p>
+
+        <!-- Author -->
+        <p class="testimonial-author">MIRANDA JOY</p>
+
+        <!-- Navigation Buttons -->
+        <button class="nav-btn left-btn">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <button class="nav-btn right-btn">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- MIDDLE STORY IMAGE -->
+      <div class="story-image-container">
+        <img
+          src="https://jelwo.myshopify.com/cdn/shop/files/about-us-2.jpg?v=1741691299"
+          class="story-img"
+          alt="story"
+        />
+      </div>
+
+      <!-- LOWER TEXT BLOCKS -->
+      <div class="container story-text-row py-5">
+        <div class="row text-center g-5">
+          <!-- Block 1 -->
+          <div class="col-lg-6">
+            <h5 class="story-title">
+              Fashion is what you’re offered four times a yea by designers
+              fashions fade
+            </h5>
+            <p class="story-desc">
+              In early 1982, founder and creative director had the idea to
+              design a bag collection where comfort, fashion, and distinction
+              are key.
+            </p>
+          </div>
+
+          <!-- Block 2 -->
+          <div class="col-lg-6">
+            <h5 class="story-title">
+              I prefer to shock rather than to bore through repetition style is
+              eternal
+            </h5>
+            <p class="story-desc">
+              I have always believed that fashion was not only to make women
+              more beautiful, but also to reassure them, give them confidence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section container py-5">
+      <!-- TOP TITLE -->
+      <div class="text-center mb-5">
+        <p class="team-subtitle">HIGHLY SKILLED</p>
+        <h2 class="team-title">Meet our teams</h2>
+      </div>
+
+      <!-- TEAM MEMBERS -->
+      <div class="row g-4 justify-content-center text-center">
+        <!-- Member 1 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="team-card">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-team-1.jpg?v=1741693184&width=450"
+              class="team-img"
+              alt="team"
+            />
+            <h5 class="team-name">HARVEY JONES</h5>
+            <p class="team-role">Ceo & founder</p>
+          </div>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="team-card">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-team-3.jpg?v=1741693183&width=450"
+              class="team-img"
+              alt="team"
+            />
+            <h5 class="team-name">MORY ORLANDO</h5>
+            <p class="team-role">Marketing</p>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="team-card">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-team-4.jpg?v=1741693183&width=450"
+              class="team-img"
+              alt="team"
+            />
+            <h5 class="team-name">HARLIE PUTH</h5>
+            <p class="team-role">Designer & model</p>
+          </div>
+        </div>
+
+        <!-- Member 4 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="team-card">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-team-2.jpg?v=1741693183&width=450"
+              class="team-img"
+              alt="team"
+            />
+            <h5 class="team-name">TRISTIN CHINEZE</h5>
+            <p class="team-role">Distribution</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIVIDER LINE -->
+      <hr class="team-divider my-5" />
+
+      <!-- BOTTOM FEATURES -->
+      <div class="row text-center g-4 justify-content-center">
+        <!-- Feature 1 -->
+        <div class="col-lg-3 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fa-solid fa-truck"></i>
+            </div>
+            <h6 class="feature-title">FAST SHIPPING</h6>
+            <p class="feature-text">
+              Free Shipping starts now! No minimums.<br />No coupon required.
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="col-lg-3 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fa-solid fa-rotate-left"></i>
+            </div>
+            <h6 class="feature-title">EASY RETURNS</h6>
+            <p class="feature-text">
+              Do everything with a good heart and<br />expect nothing in return.
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="col-lg-3 col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <i class="fa-solid fa-dollar-sign"></i>
+            </div>
+            <h6 class="feature-title">100% MONEY SECURE</h6>
+            <p class="feature-text">100% MONEY SECURE</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="jelwo-footer pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- CONTACT -->
+          <div class="col-lg-4 col-md-6">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png"
+              class="footer-logo mb-3"
+              alt="Logo"
+            />
+
+            <p class="footer-text">
+              <i class="fa-solid fa-location-dot me-2"></i>
+              55 East 10th street, New York, NY 10003
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-phone me-2"></i> + (220) 123 456 7890
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-envelope me-2"></i> demo123546@gmail.com
+            </p>
+
+            <div class="footer-social d-flex gap-3 mt-4">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-pinterest-p"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+
+          <!-- INFORMATION -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Information</h5>
+            <ul class="footer-links">
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">FAQ’s</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <!-- PRIVACY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Privacy & Terms</h5>
+            <ul class="footer-links">
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Refund policy</a></li>
+              <li><a href="#">Shipping & Return</a></li>
+              <li><a href="#">Terms & Condition</a></li>
+            </ul>
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Category</h5>
+            <ul class="footer-links">
+              <li><a href="#">Rings</a></li>
+              <li><a href="#">Earring</a></li>
+              <li><a href="#">Pendant</a></li>
+              <li><a href="#">Necklaces</a></li>
+              <li><a href="#">Bracelets</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="row align-items-center mt-5 pt-4">
+          <div class="col-lg-4">
+            <h5 class="subscribe-title">Subscribe and get 15% discount.</h5>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="subscribe-wrapper d-flex">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter email"
+              />
+              <button class="subscribe-btn">SUBSCRIBE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="text-center mt-4 pt-3 footer-copy">
+          © 2025 by spacingtech
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

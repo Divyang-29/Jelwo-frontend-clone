@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="blog_detail_page.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- ================= MOBILE NAV ================= -->
+    <div
+      class="mobile-nav d-lg-none d-flex justify-content-between align-items-center px-2 py-2 border-bottom bg-white"
+    >
+      <button
+        class="btn p-0 m-0"
+        data-bs-toggle="collapse"
+        data-bs-target="#mobileMenu"
+      >
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
+
+      <img
+        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+        class="logo-mobile"
+        alt="Jelwo Logo"
+      />
+
+      <div class="d-flex align-items-center gap-1">
+        <i class="fa-solid fa-bag-shopping fs-4"></i>
+        <span>(0)</span>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU COLLAPSE -->
+    <div class="collapse bg-white border-bottom" id="mobileMenu">
+      <ul class="list-unstyled p-3 fs-5">
+        <li class="py-2 border-bottom"><a href="index.html">Home</a></li>
+        <li class="py-2 border-bottom"><a href="shop.html">Shop</a></li>
+        <li class="py-2 border-bottom"><a href="product.html">Products</a></li>
+        <li class="py-2 border-bottom"><a href="blog.html">Blog</a></li>
+        <li class="py-2"><a href="pages.html">Pages</a></li>
+      </ul>
+    </div>
+
+    <!-- MOBILE PHONE BAR -->
+    <div
+      class="mobile-phone-bar d-lg-none text-center py-2 border-bottom bg-white"
+    >
+      <i class="fa-solid fa-headset text-brown me-2"></i>
+      <span class="fw-semibold">(220) 123 456 7890</span>
+    </div>
+
+    <header class="site-header d-none d-lg-block">
+      <div class="container-fluid py-2 border-bottom bg-white">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex align-items-center gap-3">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+              class="logo-img"
+              alt="Jelwo Logo"
+            />
+            <span class="text-muted small"
+              >Free UK standard delivery on all orders.</span
+            >
+          </div>
+
+          <div class="search-box position-relative d-none d-md-block">
+            <input
+              type="text"
+              class="form-control rounded-pill ps-4"
+              placeholder="Search product..."
+            />
+            <i
+              class="fa fa-search position-absolute top-50 end-0 translate-middle-y pe-3 text-muted"
+            ></i>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <a href="login.html" class="user-link">
+              <i class="fa-regular fa-user"></i>
+            </a>
+            <span><i class="fa-regular fa-heart"></i> (0)</span>
+            <span><i class="fa-solid fa-bag-shopping"></i> (0)</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <span class="me-3 d-flex align-items-center"
+            ><i class="fa-solid fa-headset me-2 text-brown"></i>(220) 123 456
+            7890</span
+          >
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-3 fw-semibold text-uppercase small">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="product.html"
+                  >Products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="pages.html">Pages</a>
+              </li>
+            </ul>
+          </div>
+
+          <span
+            class="d-flex align-items-center ms-3 fw-semibold text-uppercase"
+            ><i class="fa-solid fa-house-chimney me-2 text-brown"></i>Free Try
+            at Home</span
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p>HOME - NEWS</p>
+        <h1>NEWS</h1>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT GRID ================= -->
+
+    <section class="blog-details">
+      <div class="container">
+        <!-- LEFT SIDEBAR -->
+        <aside class="blog-sidebar">
+          <!-- Search -->
+          <div class="sidebar-box">
+            <input type="text" placeholder="Search" class="search-input" />
+          </div>
+
+          <!-- Recent Posts -->
+          <div class="sidebar-box">
+            <h4>Recent posts</h4>
+
+            <div class="recent-post">
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-8_1c3cdfa3-a7b1-4343-be06-30d5638e370b.jpg?v=1750223543&width=1920"
+              />
+              <div>
+                <span>MAR 10, 2025</span>
+                <p>Jewels as unique as your journey.</p>
+              </div>
+            </div>
+
+            <div class="recent-post">
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-1_66fd95ae-8368-4800-8123-8c69f48dff27.jpg?v=1750223539&width=300"
+              />
+              <div>
+                <span>MAR 02, 2025</span>
+                <p>Crafted for the moments that matter.</p>
+              </div>
+            </div>
+
+            <div class="recent-post">
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-2_f99fac11-0d22-4081-94bc-cd2ec791c782.jpg?v=1750223483&width=300"
+              />
+              <div>
+                <span>MAR 02, 2025</span>
+                <p>Timeless treasures moments.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags -->
+          <div class="sidebar-box">
+            <h4>Tags</h4>
+            <div class="tags">
+              <span>ACCESSORIES</span>
+              <span>BLOG</span>
+              <span>CLOTHING</span>
+              <span>FASHION</span>
+              <span>HANDMADE</span>
+            </div>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="sidebar-box">
+            <h4>Newsletter</h4>
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="newsletter-input"
+            />
+          </div>
+
+          <!-- Instagram -->
+          <div class="sidebar-box">
+            <h4>Instagram</h4>
+            <div class="instagram-grid">
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-1-insta-1.jpg?v=1741599446&width=300"
+              />
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-1-insta-2.jpg?v=1741599446&width=300"
+              />
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-1-insta-3.jpg?v=1741599447&width=300"
+              />
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-1-insta-4.jpg?v=1741599447&width=300"
+              />
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-1-insta-5.jpg?v=1741599447&width=300"
+              />
+              <img
+                src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-1-insta-6.jpg?v=1741599447&width=300"
+              />
+            </div>
+          </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="blog-content">
+          <!-- Featured Image -->
+          <img
+            src="https://jelwo.myshopify.com/cdn/shop/articles/jewelry-blog-8_1c3cdfa3-a7b1-4343-be06-30d5638e370b.jpg?v=1750223543&width=1920"
+            class="blog-image"
+          />
+
+          <!-- Meta -->
+          <div class="blog-meta">
+            Mar 10, 2025 / By Andrew Johns / 3 comments
+          </div>
+
+          <!-- Title -->
+          <h1 class="article-title">Jewels as unique as your journey.</h1>
+
+          <!-- Text -->
+          <p class="article-text">
+            As part of our mission create space for women to express their
+            sensuality without shame fear or the patriarchal gaze we’re asking
+            women to invite us into their most intimate space.
+          </p>
+
+          <p class="article-text">
+            Style is the only thing you can’t buy. It’s not in a shopping bag, a
+            label, or a price tag. It’s something reflected from our soul to the
+            outside world – an emotion.
+          </p>
+
+          <!-- Image Grid -->
+          <div class="article-images">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0728/4994/8973/files/artical-des2.jpg?v=1704446013"
+            />
+            <img
+              src="https://cdn.shopify.com/s/files/1/0728/4994/8973/files/artical-des1.jpg?v=1704446013"
+            />
+          </div>
+
+          <!-- Quote -->
+          <blockquote class="article-quote">
+            I thank you for the recognition of the brilliance. It’s something
+            reflected from our soul to the outside world – an emotion.
+          </blockquote>
+
+          <!-- Paragraph -->
+          <p class="article-text">
+            Fashion is what you’re offered four times a year by designers. And
+            style is what you choose. Shoes transform your body language and
+            attitude.
+          </p>
+
+          <!-- Tags -->
+          <div class="article-tags">
+            <span>ACCESSORIES</span>
+            <span>BLOG</span>
+            <span>CLOTHING</span>
+            <span>FASHION</span>
+            <span>HANDMADE</span>
+          </div>
+
+          <!-- Share -->
+          <div class="article-share">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-pinterest-p"></i>
+          </div>
+
+          <!-- Prev / Next -->
+          <div class="article-nav">
+            <span>← PREV POST</span>
+            <span>NEXT POST →</span>
+          </div>
+
+          <!-- Comments -->
+          <div class="comments">
+            <h4>Comment (3)</h4>
+
+            <div class="comment">
+              <div class="avatar">Fs</div>
+              <div>
+                <strong>fsfef</strong>
+                <span>Oct 03, 2025</span>
+                <p>ergddgfgrg</p>
+              </div>
+            </div>
+
+            <div class="comment">
+              <div class="avatar">SD</div>
+              <div>
+                <strong>sdfj</strong>
+                <span>Aug 28, 2025</span>
+                <p>test comment</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comment Form -->
+          <div class="comment-form">
+            <h4>Leave a comment</h4>
+            <input type="text" placeholder="Name*" />
+            <input type="email" placeholder="Email address*" />
+            <textarea placeholder="Message*"></textarea>
+            <button>POST COMMENT</button>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="jelwo-footer pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- CONTACT -->
+          <div class="col-lg-4 col-md-6">
+            <img
+              src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png"
+              class="footer-logo mb-3"
+              alt="Logo"
+            />
+
+            <p class="footer-text">
+              <i class="fa-solid fa-location-dot me-2"></i>
+              55 East 10th street, New York, NY 10003
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-phone me-2"></i> + (220) 123 456 7890
+            </p>
+            <p class="footer-text">
+              <i class="fa-solid fa-envelope me-2"></i> demo123546@gmail.com
+            </p>
+
+            <div class="footer-social d-flex gap-3 mt-4">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-pinterest-p"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+
+          <!-- INFORMATION -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-heading">Information</h5>
+            <ul class="footer-links">
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">FAQ’s</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <!-- PRIVACY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Privacy & Terms</h5>
+            <ul class="footer-links">
+              <li><a href="#">Privacy policy</a></li>
+              <li><a href="#">Refund policy</a></li>
+              <li><a href="#">Shipping & Return</a></li>
+              <li><a href="#">Terms & Condition</a></li>
+            </ul>
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-heading">Category</h5>
+            <ul class="footer-links">
+              <li><a href="#">Rings</a></li>
+              <li><a href="#">Earring</a></li>
+              <li><a href="#">Pendant</a></li>
+              <li><a href="#">Necklaces</a></li>
+              <li><a href="#">Bracelets</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="row align-items-center mt-5 pt-4">
+          <div class="col-lg-4">
+            <h5 class="subscribe-title">Subscribe and get 15% discount.</h5>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="subscribe-wrapper d-flex">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter email"
+              />
+              <button class="subscribe-btn">SUBSCRIBE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="text-center mt-4 pt-3 footer-copy">
+          © 2025 by spacingtech
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
